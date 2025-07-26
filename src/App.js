@@ -1,5 +1,6 @@
 
 import './App.css';
+// import About from './components/About';
 import Navbar from './components/Navbar';
 import TextForms from './components/TextForms';
 
@@ -12,6 +13,8 @@ function App() {
 
   <TextForms heading="Enter the Text to analyze below"/>
 </div>
+
+{/* <About/> */}
 
   </>
   );

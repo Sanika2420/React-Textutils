@@ -25,6 +25,16 @@ const handleClearClick = ()=>{
   setText(newText)
 }
 
+const handleCapitalizedClick = ()=>{
+  // console.log("Uppercase was clicked"+ text);
+  let newText = text
+      .split(' ')
+      .map(word => word.charAt(0).toUpperCase() + word.slice(1).toLowerCase())
+      .join(' ');
+  setText(newText)
+}
+
+
   const [text, setText] = useState(' ');
 
   return (
@@ -37,7 +47,10 @@ const handleClearClick = ()=>{
     <button className="btn btn-primary mx-2"  onClick={handleUpClick}>Convert to uppercase</button>
     <button className="btn btn-primary mx-2"  onClick={handleLoClick}>Convert to Lowercase</button>
     <button className="btn btn-primary mx-2"  onClick={handleClearClick}>Clear Text</button>
+    <button className="btn btn-primary mx-2"  onClick={handleCapitalizedClick}>Capitalize Text</button>
 
+
+    
     </div>
     <div className="container my-3">
       <h1>Your text summary</h1>
