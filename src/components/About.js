@@ -3,29 +3,29 @@ import React, {useState} from 'react'
 export default function About() {
 
     const [myStyle, setmyStyle] = useState({
-        color : 'white',
-        background:'black',
+        color : 'black',
+        background:'white',
         border: '1px solid white'
     })
 
-    const [btntext, setbtntext] = useState("Enable light mode")
+    const [btntext, setbtntext] = useState("Enable dark mode")
 
 
     const toggleStyle = () =>{
-        if(myStyle.color === 'white' ){
+        if(myStyle.color === 'black' ){
             setmyStyle({
 
-                color:'black',
-                backgroundColor:'white'
-            })
-            setbtntext("Enable dark mode")
-        }
-        else{
-            setmyStyle({
                 color:'white',
                 backgroundColor:'black'
             })
-             setbtntext("Enable light mode")
+            setbtntext("Enable light mode")
+        }
+        else{
+            setmyStyle({
+                color:'black',
+                backgroundColor:'white'
+            })
+             setbtntext("Enable dark mode")
         }
     }
 

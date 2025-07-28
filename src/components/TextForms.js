@@ -6,12 +6,15 @@ const handleUpClick = ()=>{
   // console.log("Uppercase was clicked"+ text);
   let newText = text.toUpperCase();
   setText(newText)
+  props.showAlert("Converted to Uppercase","success");
 }
 
 const handleLoClick = ()=>{
   // console.log("Uppercase was clicked"+ text);
   let newText = text.toLowerCase();
   setText(newText)
+   props.showAlert("Converted to Lowercase","success");
+  
 }
 
 const handleOnChange = (event)=>{
@@ -23,6 +26,8 @@ const handleClearClick = ()=>{
   // console.log("Uppercase was clicked"+ text);
   let newText = ' ';
   setText(newText)
+     props.showAlert("Text cleared","success");
+
 }
 
 const handleCapitalizedClick = ()=>{
@@ -32,6 +37,8 @@ const handleCapitalizedClick = ()=>{
       .map(word => word.charAt(0).toUpperCase() + word.slice(1).toLowerCase())
       .join(' ');
   setText(newText)
+     props.showAlert("Capitalized successfully","success");
+
 }
 
 
