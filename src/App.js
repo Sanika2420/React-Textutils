@@ -11,8 +11,7 @@ import Alert from './components/Alert';
 //   Route,
 //   Link
 // } from "react-router-dom";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-
+import { Routes, Route } from "react-router-dom";
 
 
 function App() {
@@ -46,17 +45,27 @@ function App() {
   }
   return (
   <>
-    <Router>
+    {/* <Router> */}
   <Navbar title="textutils" mode={mode} togglemode={toggleMode}/>
   <Alert alert={alert}/>
   <div className="container my-3">
+     {/* <Switch>
+          <Route path="/about">
+            <About />
+          </Route>
+          <Route path="/">
+            <TextForms showAlert={showAlert} heading="Enter the text to analyze below" mode={mode}/>
+          </Route>
+        </Switch> */}
+        
     <Routes>
-  <Route path="/about" element={<About />} />
-  <Route path="/" element={<TextForms showAlert={showAlert} heading="Enter the Text to analyze below" mode={mode} />} />
+  <Route exact path="/about" element={<About />} />
+  <Route exact path="/" element={<TextForms showAlert={showAlert} heading="Enter the Text to analyze below" mode={mode} />} />
 </Routes>
     
   </div>
-  </Router>
+  {/* </Router> */}
+  
 
 
 
